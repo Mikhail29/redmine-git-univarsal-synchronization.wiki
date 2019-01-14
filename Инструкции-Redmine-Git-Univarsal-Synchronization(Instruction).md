@@ -4,7 +4,7 @@
 
 Данный модуль позволяет проводить синхронизацию локального хранилища и удаленного. Данный модуль универсальный так как может работать со всеми репозитория которые поддерживают веб хуки.
 
-**Для установки переходим в директорию плагинов Redmine и выполняем git clone git@github.com:Mikhail29/redmine-git-univarsal-synchronization.git gituniversalsync.**
+**Для установки переходим в директорию плагинов Redmine и выполняем `git clone git@github.com:Mikhail29/redmine-git-univarsal-synchronization.git gituniversalsync.`**
 
 В настройках находятся такие параметры:
 * Prune - добавляет параметр -p git fetch
